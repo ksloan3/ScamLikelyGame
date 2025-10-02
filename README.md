@@ -1,2 +1,2 @@
 # DIS-Final-Project-Game
-# ScamLikelyGame
+# Play Game: https://kmsloan4.itch.io/
