@@ -1,0 +1,79 @@
+[gd_scene load_steps=7 format=3 uid="uid://cigm5d77vnwfk"]
+
+[ext_resource type="Script" uid="uid://chdunoine3xv8" path="res://scripts/money_bar.gd" id="1_72vtl"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="2_ujk8a"]
+[ext_resource type="Texture2D" uid="uid://2aq2d6rjovvv" path="res://assets/Icons_Essential/v1.2/Icons/Cash2.png" id="3_bc0fl"]
+[ext_resource type="Texture2D" uid="uid://hybama56o3cj" path="res://assets/Icons_Essential/v1.2/Icons/Trophy.png" id="4_y0ykk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_stb21"]
+bg_color = Color(1, 0.937255, 0.74902, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w7sgo"]
+bg_color = Color(0.0784314, 0.933333, 0.0784314, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[node name="MoneyBar" type="Control"]
+z_index = 3
+layout_mode = 3
+anchor_top = 0.0200617
+anchor_right = 1.0
+anchor_bottom = 1.02006
+offset_top = -324.0
+offset_right = -1152.0
+offset_bottom = -971.999
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_72vtl")
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -242.0
+offset_top = 18.0
+offset_right = 242.0
+offset_bottom = 56.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_ujk8a")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/background = SubResource("StyleBoxFlat_stb21")
+theme_override_styles/fill = SubResource("StyleBoxFlat_w7sgo")
+step = 0.5
+
+[node name="MoneyIcon" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -285.0
+offset_top = 18.0
+offset_right = -245.0
+offset_bottom = 56.0
+grow_horizontal = 2
+texture = ExtResource("3_bc0fl")
+
+[node name="TrophyIcon" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 250.0
+offset_top = 18.0
+offset_right = 290.0
+offset_bottom = 58.0
+grow_horizontal = 2
+texture = ExtResource("4_y0ykk")

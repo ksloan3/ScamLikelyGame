@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dnk2t4jd8jd3r"
+path="res://.godot/imported/Three Red Hearts - Puzzle Pieces.ogg-a3210a149bdc7d6635c2374420b4aad0.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/Three Red Hearts - Puzzle Pieces.ogg"
+dest_files=["res://.godot/imported/Three Red Hearts - Puzzle Pieces.ogg-a3210a149bdc7d6635c2374420b4aad0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

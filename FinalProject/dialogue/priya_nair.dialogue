@@ -1,0 +1,73 @@
+~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- "Hi Priya, I’m from Dropbox. You might’ve broken some terms so we’re checking before we take action immediately."
+	set GameManager.bad_response += 1
+	Priya:  "Hold on — who exactly are you and what kind of ‘action’ are you talking about?"
+
+# bad
+- "Hey Priya, we noticed some strange Dropbox activity and might need to suspend your account today. Can I ask you a few things?"
+	set GameManager.bad_response += 1
+	Priya:  "Hold on — who exactly are you and what kind of ‘action’ are you talking about?"
+	
+# good
+- "Hello Ms. Nair, this is Alex from Dropbox Trust & Compliance. We’re conducting a policy audit related to data access. Your account was flagged for review."
+	Priya: "Okay… that sounds serious. What kind of review are you referring to?"
+
+~ layer_2
+# bad
+- "It’s not a big deal — we just need to make sure you didn’t break anything. Happens all the time with Dropbox compliance checks."
+	set GameManager.bad_response += 1
+	Priya:  "You’re being a little vague for a compliance team. I’d like something official in writing."
+	
+# good
+- "I understand your concern. This is not punitive. We’re confirming access against updates. I’ll explain before anything — and you can stop at any time."
+	Priya: "I appreciate the explanation. Go ahead and walk me through the process first."
+# bad
+- "Don’t worry, I just need to run you through a quick check. Should only take a second and I’ll handle the rest for you."
+	set GameManager.bad_response += 1
+	Priya:  "You’re being a little vague for a compliance team. I’d like something official in writing."
+
+
+~ layer_3
+# bad
+- "Look, it’s just a couple of quick questions to clear the flag. No need for all the legal stuff — it slows everything down."
+	set GameManager.bad_response += 1
+	Priya:  "Still not comfortable. I don’t share anything like that over the phone."
+
+# bad
+- "I’ve done this with several users today. It’s completely normal — trust me, you’re not in any trouble with Dropbox."
+	set GameManager.bad_response += 1
+	Priya:  "Still not comfortable. I don’t share anything like that over the phone."
+
+# good
+- "This call is recorded. We ask for no passwords — just sync metadata already in your logs. You control what’s shared and can stop at any time."
+	Priya: "Alright, that makes sense. What do you need to verify exactly?"
+
+
+~ layer_4
+# good
+- "To match the flagged access, I need your name, Dropbox-linked email, and approx. date of last sync — no private content is requested."
+
+# bad
+- "I just need your email, full name, and the last time you used Dropbox. That’s enough to clear the record quickly."
+	set GameManager.bad_response += 1
+# bad
+- "Just give me the name on the account and when you last uploaded something. We’ll sort the rest out later."
+	set GameManager.bad_response += 1
+
+# win
+if GameManager.bad_response < 2:
+	Priya: "Sure. Full name is Priya Amita Nair, email is priyanair.secure@gmail.com, and I last synced files two days ago — probably Friday morning. Let me know if you need more."
+	do GameManager.success()
+
+# fail
+else:
+	Priya: "Yeah, no — I’m not giving you anything over the phone. I’ll log into my account directly and contact support myself. Goodbye."
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END

@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://xmud5ivkrw4t"]
+
+[ext_resource type="Script" uid="uid://du2lfeb3plct8" path="res://scripts/screens/intro.gd" id="1_4bx60"]
+[ext_resource type="Texture2D" uid="uid://3mevaxv0t246" path="res://assets/IntroImage.png" id="1_yjqpq"]
+[ext_resource type="Texture2D" uid="uid://bixv662js1uj7" path="res://assets/IntroImage2.png" id="2_4bx60"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="4_i2l1n"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i2l1n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yjqpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4bx60")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="Intro" type="Node2D"]
+script = ExtResource("1_4bx60")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Image" type="AnimatedSprite2D" parent="."]
+scale = Vector2(14.5113, 14.5113)
+sprite_frames = SubResource("SpriteFrames_i2l1n")
+autoplay = "default"
+frame_progress = 0.437906
+
+[node name="Label" type="Label" parent="."]
+offset_left = 361.0
+offset_top = 194.0
+offset_right = 578.0
+offset_bottom = 315.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.411765)
+theme_override_fonts/font = ExtResource("4_i2l1n")
+theme_override_font_sizes/font_size = 22
+text = "Note: click anywhere on the screen to go next."
+autowrap_mode = 2
+
+[connection signal="tree_exiting" from="." to="." method="_on_tree_exiting"]

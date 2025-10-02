@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d3ae5oc32ibcp"
+path="res://.godot/imported/brian_jensen.dialogue-ed8f94e794958eaefb1c754bd9421c49.tres"
+
+[deps]
+
+source_file="res://dialogue/brian_jensen.dialogue"
+dest_files=["res://.godot/imported/brian_jensen.dialogue-ed8f94e794958eaefb1c754bd9421c49.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,33 @@
+[gd_scene load_steps=7 format=3 uid="uid://m2sek37daidg"]
+
+[ext_resource type="Texture2D" uid="uid://cugpyb0k80m63" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot02a.png" id="1_rr1i4"]
+[ext_resource type="Texture2D" uid="uid://cy8hswfujp6mx" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot02b.png" id="2_hpaxq"]
+[ext_resource type="Script" uid="uid://dsj4b6apg2uv2" path="res://scripts/apps/contacts_app.gd" id="3_rr1i4"]
+[ext_resource type="Texture2D" uid="uid://d21vs4mw1uq7m" path="res://assets/Icons_Essential/v1.2/Icons/Team.png" id="4_q2l78"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0tnpc"]
+texture = ExtResource("1_rr1i4")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vtaks"]
+texture = ExtResource("2_hpaxq")
+
+[node name="ContactsApp" type="Button"]
+offset_left = -127.0
+offset_top = -66.0
+offset_right = -103.0
+offset_bottom = -42.0
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_vtaks")
+theme_override_styles/normal = SubResource("StyleBoxTexture_vtaks")
+script = ExtResource("3_rr1i4")
+
+[node name="Contacts" type="Sprite2D" parent="."]
+position = Vector2(12, 12)
+texture = ExtResource("4_q2l78")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

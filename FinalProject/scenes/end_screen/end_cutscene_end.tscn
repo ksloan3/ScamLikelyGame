@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://buuyrl7vj4enl"]
+
+[ext_resource type="Script" uid="uid://cn4ki65hhyhdl" path="res://scripts/screens/end_cutscene_end.gd" id="1_d1y5r"]
+
+[node name="EndCutsceneEnd" type="Node2D"]
+script = ExtResource("1_d1y5r")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -670.0
+offset_top = -410.0
+offset_right = 689.0
+offset_bottom = 365.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

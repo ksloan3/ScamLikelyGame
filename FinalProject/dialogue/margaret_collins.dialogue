@@ -1,0 +1,73 @@
+~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- "Hello, is this Margaret? I'm from, uh… some tech support company, and I need your password like, right now or you'll lose everything. "
+	set GameManager.bad_response += 1
+	Margaret: "Excuse me? Who are you again?"
+	
+# bad
+- "Hey, Margaret. This is Steve. You don't know me, but I'm calling about your email account. Something weird happened. Can you help me fix it?"
+	set GameManager.bad_response += 1
+	Margaret: "Excuse me? Who are you again?"
+	
+# good
+- "Good afternoon, Mrs. Collins. This is Daniel from the Digital Safety Team. We're running a brief login check due to odd activity earlier today. Please stay on the line."
+	Margaret: "Oh dear, I did get a strange email this morning. Thank you for calling! What do I need to do?"
+
+~ layer_2
+
+# bad
+- "Margaret, I need you to stay calm, but this is a serious situation. There’s been suspicious activity, and we have to act quickly or your account could be locked permanently. "
+	set GameManager.bad_response += 1
+	Margaret: "I don’t really understand what this is about… Are you sure you’re calling from somewhere official? I’m not saying no, I just need to be careful these days."
+	
+# good
+- "Before we continue, I want to assure you this call is recorded and follows privacy rules. I can verify non-sensitive info first to help you feel safe before we proceed."
+	Margaret: "That’s very kind of you. I do worry about scams these days. Yes, please — go ahead and verify those details"
+# bad
+- "Let’s skip all the formal stuff and just get this over with, okay? I already know what’s going on with your account, and I just need you to follow my instructions step by step. "
+	set GameManager.bad_response += 1
+	Margaret: "I don’t really understand what this is about… Are you sure you’re calling from somewhere official? I’m not saying no, I just need to be careful these days."
+	
+~ layer_3
+# bad
+- Look, if this wasn’t real, I wouldn’t have your number or know there was a problem. I’m here to fix it, but we need to keep moving or it’ll get worse if you delay any longer."
+	set GameManager.bad_response += 1
+	Margaret: "Hmm… I’m still not totally convinced, but I guess I’ll listen a little longer. Just… please don’t rush me, alright?"
+
+
+# bad
+- "Oh no, I get it — these scams are everywhere. But you don’t have to worry about this one, okay? I do this kind of thing all the time. Just stay with me and we’ll get it sorted."
+	set GameManager.bad_response += 1
+	Margaret: "Hmm… I’m still not totally convinced, but I guess I’ll listen a little longer. Just… please don’t rush me, alright?"
+	
+# good
+- "I completely understand your caution — it’s good to be careful. I can walk you through a quick verification first to confirm this is real before moving forward together."
+	Margaret: "Okay… that sounds reasonable. I do appreciate you taking the time to explain. What do I need to do first?"
+	
+~ layer_4
+# good
+- "To complete your verification, I just need to confirm your full name and email — nothing sensitive, just details already listed on your email account file."
+
+# bad
+- "To move forward, I need your full name, email, and password. Just tell me those and I can take care of the issue right now without delays or complications."
+	set GameManager.bad_response += 1
+# bad
+- "Alright, let’s go ahead and get your name, email, and usual login stuff so I can run it through the system real quick and prevent anything from getting worse."
+	set GameManager.bad_response += 1
+
+# win
+if GameManager.bad_response < 2:
+	Margaret: "Alright... my name is Margaret Anne Collins, and the email I use is margaretac1947@gmail.com. Let me know if you need anything else to keep my account safe."
+	do GameManager.success()
+
+# fail
+else:
+	Margaret: "You know what, something about this just doesn’t feel right. I’m going to call my provider directly and check. Please don’t call me again."
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END

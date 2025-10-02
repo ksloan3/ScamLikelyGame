@@ -1,0 +1,55 @@
+[gd_scene load_steps=5 format=3 uid="uid://bokyjht0sebu5"]
+
+[ext_resource type="Script" uid="uid://cyikko6kj8moo" path="res://scripts/screens/exit_screen.gd" id="1_6qfpu"]
+[ext_resource type="Texture2D" uid="uid://w3xtv8wlahks" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_BarFill01f.png" id="2_paa7y"]
+[ext_resource type="Theme" uid="uid://dfadl2n5r583s" path="res://Emailthings/new_theme.tres" id="3_28fhb"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="4_xe0p1"]
+
+[node name="Exit Screen" type="Node2D"]
+script = ExtResource("1_6qfpu")
+
+[node name="bg" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(5.72205e-06, 7.7486e-07)
+scale = Vector2(36, 216)
+texture = ExtResource("2_paa7y")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -451.0
+offset_top = -294.0
+offset_right = 469.0
+offset_bottom = -115.0
+theme = ExtResource("3_28fhb")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xe0p1")
+theme_override_font_sizes/font_size = 66
+text = "Are you sure you want to quit?"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Yes" type="Button" parent="."]
+offset_left = -306.0
+offset_top = -83.0
+offset_right = 288.0
+offset_bottom = 58.0
+theme = ExtResource("3_28fhb")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xe0p1")
+theme_override_font_sizes/font_size = 66
+text = "Yes, Exit"
+
+[node name="No" type="Button" parent="."]
+offset_left = -310.0
+offset_top = 102.0
+offset_right = 284.0
+offset_bottom = 243.0
+theme = ExtResource("3_28fhb")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xe0p1")
+theme_override_font_sizes/font_size = 66
+text = "No, Continue"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[connection signal="pressed" from="Yes" to="." method="_on_yes_pressed"]
+[connection signal="pressed" from="No" to="." method="_on_no_pressed"]

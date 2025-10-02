@@ -1,0 +1,194 @@
+[gd_scene load_steps=12 format=3 uid="uid://wfrwf2ignku5"]
+
+[ext_resource type="Script" uid="uid://dv0x3rnnjuy55" path="res://scripts/apps/keypad.gd" id="1_kvhg3"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="1_p7ncj"]
+[ext_resource type="Script" uid="uid://boq4cs4ipf3x8" path="res://scripts/apps/keypad_control.gd" id="2_2e2a8"]
+[ext_resource type="Texture2D" uid="uid://b0rjki2vky6rh" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01b.png" id="2_kvhg3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h3wci"]
+bg_color = Color(0.678431, 0.717647, 0.768627, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvhg3"]
+bg_color = Color(0.560784, 0.596078, 0.682353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2e2a8"]
+bg_color = Color(0.678431, 0.717647, 0.768627, 1)
+
+[sub_resource type="Theme" id="Theme_tb062"]
+default_font = ExtResource("1_p7ncj")
+default_font_size = 32
+Button/styles/disabled = SubResource("StyleBoxFlat_kvhg3")
+Button/styles/focus = SubResource("StyleBoxFlat_2e2a8")
+Button/styles/hover = SubResource("StyleBoxFlat_kvhg3")
+Button/styles/normal = SubResource("StyleBoxFlat_2e2a8")
+Button/styles/pressed = SubResource("StyleBoxFlat_2e2a8")
+
+[sub_resource type="ImageTexture" id="ImageTexture_kbqoo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r7s11"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2e2a8"]
+size = Vector2(279, 27)
+
+[node name="Keypad" type="Node2D"]
+position = Vector2(40, -266)
+script = ExtResource("1_kvhg3")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 261.0
+offset_bottom = 214.02
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("2_2e2a8")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 2
+anchor_left = 0.0191087
+anchor_top = 0.0371928
+anchor_right = 1.10723
+anchor_bottom = 1.06981
+offset_right = -36.0489
+offset_bottom = -24.3914
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_p7ncj")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3wci")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="Control/VBoxContainer"]
+layout_mode = 2
+columns = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "   1   "
+
+[node name="Button2" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "   2   "
+
+[node name="Button3" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "3"
+
+[node name="Button4" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "4"
+
+[node name="Button5" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "5"
+
+[node name="Button6" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "6"
+
+[node name="Button7" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "7"
+
+[node name="Button8" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "8"
+
+[node name="Button9" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "9"
+
+[node name="ButtonBack" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "<"
+
+[node name="Button0" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "0"
+
+[node name="ButtonCall" type="Button" parent="Control/VBoxContainer/GridContainer"]
+layout_mode = 2
+theme = SubResource("Theme_tb062")
+text = "Call "
+icon = SubResource("ImageTexture_kbqoo")
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -7.0
+offset_top = -3.0
+offset_right = 303.0
+offset_bottom = 240.0
+mouse_filter = 2
+texture = ExtResource("2_kvhg3")
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 0
+anchor_left = -0.0255428
+anchor_top = -0.0934492
+anchor_right = 1.1622
+anchor_bottom = 0.0327072
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Exit" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 273.0
+offset_top = -20.0
+offset_right = 293.0
+offset_bottom = 9.0
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.984314, 0.262745, 0.262745, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.941176, 0.25098, 0.25098, 1)
+theme_override_fonts/font = ExtResource("1_p7ncj")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_r7s11")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_r7s11")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_r7s11")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_r7s11")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_r7s11")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_r7s11")
+text = "X"
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(134.5, -7.5)
+shape = SubResource("RectangleShape2D_2e2a8")
+
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button3" to="Control" method="_on_button_3_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button4" to="Control" method="_on_button_4_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button5" to="Control" method="_on_button_5_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button6" to="Control" method="_on_button_6_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button7" to="Control" method="_on_button_7_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button8" to="Control" method="_on_button_8_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button9" to="Control" method="_on_button_9_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/ButtonBack" to="Control" method="_on_button_back_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/Button0" to="Control" method="_on_button_0_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/GridContainer/ButtonCall" to="Control" method="_on_button_call_pressed"]
+[connection signal="pressed" from="Control/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Control/Exit" to="Control" method="_on_exit_pressed"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

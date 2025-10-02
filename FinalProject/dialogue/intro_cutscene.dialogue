@@ -1,0 +1,11 @@
+~ start
+It's a typical Thursday night. As usual, you don't want to do anything.
+[shake rate=20 level=10]Ring![/shake]
+A call came in.
+Boss: “Hey you. Low-level scammer.”
+Boss: “You’re behind on your targets. You’re out of the operation unless you can get your numbers back up.”
+Uh oh.
+Looks like your days of lazing off have been caught.
+do GameManager.end_intro()
+
+=> END

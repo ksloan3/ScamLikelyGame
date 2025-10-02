@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bxj3x7preiac7"
+path="res://.godot/imported/wrong_number.dialogue-bc4918b75558a20e2656743a7d69c6d3.tres"
+
+[deps]
+
+source_file="res://dialogue/wrong_number.dialogue"
+dest_files=["res://.godot/imported/wrong_number.dialogue-bc4918b75558a20e2656743a7d69c6d3.tres"]
+
+[params]
+
+defaults=true

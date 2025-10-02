@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://dfadl2n5r583s"]
+
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="1_6pma3"]
+
+[resource]
+default_font = ExtResource("1_6pma3")
+default_font_size = 33

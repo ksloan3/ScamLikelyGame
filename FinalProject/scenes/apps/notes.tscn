@@ -1,0 +1,197 @@
+[gd_scene load_steps=9 format=3 uid="uid://c02citi62rhux"]
+
+[ext_resource type="Script" uid="uid://chhux7d25qyba" path="res://scripts/apps/notes.gd" id="1_0huyu"]
+[ext_resource type="Texture2D" uid="uid://cocykbfdlpjtb" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_InputField01a.png" id="2_kprlc"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="3_r5614"]
+[ext_resource type="Script" uid="uid://cb60ga4hvh6cr" path="res://scripts/apps/contacts_people.gd" id="4_18dwe"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_etq1e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0huyu"]
+size = Vector2(240, 26)
+
+[sub_resource type="Theme" id="Theme_0huyu"]
+default_font = ExtResource("3_r5614")
+default_font_size = 11
+Label/colors/font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Theme" id="Theme_7yxw5"]
+default_font = ExtResource("3_r5614")
+default_font_size = 22
+Label/colors/font_color = Color(0, 0, 0, 1)
+
+[node name="Notes" type="Node2D"]
+position = Vector2(-443, 190)
+script = ExtResource("1_0huyu")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -38.0
+offset_top = -78.0
+offset_right = 223.0
+offset_bottom = 136.02
+mouse_filter = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -10.0
+offset_top = -26.0
+offset_right = 262.0
+offset_bottom = 166.0
+mouse_filter = 2
+texture = ExtResource("2_kprlc")
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.0383142
+anchor_top = -0.121484
+anchor_right = 1.00383
+anchor_bottom = 0.0280348
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Exit" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 222.0
+offset_top = -26.0
+offset_right = 262.0
+offset_bottom = 14.0
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.984314, 0.262745, 0.262745, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.941176, 0.25098, 0.25098, 1)
+theme_override_fonts/font = ExtResource("3_r5614")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_etq1e")
+text = "X"
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-40, -88)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(115, 0)
+shape = SubResource("RectangleShape2D_0huyu")
+
+[node name="People" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+script = ExtResource("4_18dwe")
+
+[node name="MargaretCollins" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 218.0
+offset_bottom = 21.0
+theme = SubResource("Theme_0huyu")
+text = "SCAM PREMISE:
+You are calling for a \"security check\" for unusual login activity on Margaret's email."
+autowrap_mode = 2
+
+[node name="CarlJenkins" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 218.0
+offset_bottom = 21.0
+theme = SubResource("Theme_0huyu")
+text = "SCAM PREMISE:
+You are emailing as Carl’s retirement account provider, requesting personal info under the guise of a mandatory security re-verification for senior accounts.
+"
+autowrap_mode = 2
+
+[node name="BrianJensen" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 210.0
+offset_bottom = 66.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You are calling from Brian's email provider’s billing support line, claiming there’s a problem with his auto-payment method on file. You say his account will be downgraded or suspended if not resolved."
+autowrap_mode = 2
+
+[node name="DanaMorales" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 217.0
+offset_bottom = 69.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You're contacting Dana from Google Workplace Support about a terms of service update requiring manual confirmation of her account to avoid temporary deactivation due to inactivity."
+autowrap_mode = 2
+
+[node name="TashaReid" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 217.0
+offset_bottom = 69.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You’re impersonating Venmo’s Account Verification Department through email, requesting revalidation of account details after a recent change to their user agreement. "
+autowrap_mode = 2
+
+[node name="PriyaNair" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 217.0
+offset_bottom = 69.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You're calling from Dropbox Trust & Compliance about a policy audit. Priya's account showed unusual cloud activity that may violate new terms, and you need her to verify usage."
+autowrap_mode = 2
+
+[node name="MarcusAllen" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 217.0
+offset_bottom = 69.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You’re impersonating the GitHub Enterprise Security Team, alerting Marcus to a pending key expiration issue on his SSH credentials due to a recent GPG trust chain update. s"
+autowrap_mode = 2
+
+[node name="ElijahBrooks" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -34.0
+offset_top = -67.0
+offset_right = 217.0
+offset_bottom = 69.0
+theme = SubResource("Theme_7yxw5")
+theme_override_font_sizes/font_size = 11
+text = "SCAM PREMISE:
+You're contacting Elijah from Microsoft Azure Identity Services about a sign-in from an outdated device. To maintain access to security tools in his developer subscription, identity metadata must be confirmed for audit logs."
+autowrap_mode = 2
+
+[connection signal="pressed" from="Control/Exit" to="." method="_on_exit_pressed"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

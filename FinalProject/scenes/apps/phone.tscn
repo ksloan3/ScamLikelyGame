@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://blbibln06cpy8"]
+
+[ext_resource type="Texture2D" uid="uid://t0nw3q24laf0" path="res://assets/Icons_Essential/v1.2/Icons/Telephone.png" id="1_n300u"]
+[ext_resource type="Texture2D" uid="uid://cugpyb0k80m63" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot02a.png" id="2_ekikk"]
+[ext_resource type="Texture2D" uid="uid://cy8hswfujp6mx" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot02b.png" id="3_ei57f"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0tnpc"]
+texture = ExtResource("2_ekikk")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vtaks"]
+texture = ExtResource("3_ei57f")
+
+[sub_resource type="GDScript" id="GDScript_gyyn4"]
+script/source = "extends Button
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+
+
+func _on_pressed() -> void:
+	if !get_parent().get_node(\"Keypad\"):
+		var keypad_scene = load(\"res://scenes/apps/keypad.tscn\")
+		var keypad = keypad_scene.instantiate()
+		add_sibling(keypad)
+	else:
+		get_parent().get_node(\"Keypad\").queue_free()
+"
+
+[node name="Phone" type="Button"]
+offset_left = -127.0
+offset_top = -66.0
+offset_right = -103.0
+offset_bottom = -42.0
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0tnpc")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_vtaks")
+theme_override_styles/normal = SubResource("StyleBoxTexture_vtaks")
+script = SubResource("GDScript_gyyn4")
+
+[node name="Telephone" type="Sprite2D" parent="."]
+position = Vector2(12, 12)
+texture = ExtResource("1_n300u")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

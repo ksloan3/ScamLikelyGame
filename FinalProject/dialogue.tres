@@ -1,0 +1,6 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://dqhr0klhs8v74"]
+
+[ext_resource type="Texture2D" uid="uid://cugpyb0k80m63" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot02a.png" id="1_shovw"]
+
+[resource]
+texture = ExtResource("1_shovw")

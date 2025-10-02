@@ -1,0 +1,15 @@
+~ start
+You: “Hey Boss, I cleared the target quota.”
+Boss: “...”
+You: “Hello?”
+Boss: “Oh, nice job. Wire over the cash.”
+You: “Ok.”
+You send the money to your boss.
+You: “By the way, when do I get paid?”
+Boss: “...”
+The Boss hangs up.
+Looks like the last victim... was you.
+
+do GameManager.end_cutscene_end()
+
+=> END

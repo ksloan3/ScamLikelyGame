@@ -1,0 +1,9 @@
+~ start
+You’ve seen how easily it can happen. A fake email. A convincing voice. A split-second decision.
+But this isn't just a game.
+Last year alone, nearly 1 million people in the United States alone fell victim to online scams according to the FBI’s Internet Crime Complaint Center.
+Stay sharp. Question what feels off. And help others do the same.
+Thanks for playing Scam Likely. Stay safe out there.
+
+do GameManager.final_quit()
+=> END

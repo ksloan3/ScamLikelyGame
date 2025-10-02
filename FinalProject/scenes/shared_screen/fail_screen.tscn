@@ -1,0 +1,117 @@
+[gd_scene load_steps=7 format=3 uid="uid://bidion0oeyna4"]
+
+[ext_resource type="Script" uid="uid://b7yhrfwa07t3y" path="res://scripts/screens/fail_screen.gd" id="1_o857u"]
+[ext_resource type="Texture2D" uid="uid://cjoq54wkwcnwr" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01a.png" id="2_renkj"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="3_5ew4a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o857u"]
+bg_color = Color(0.87451, 0.898039, 0.913725, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 15.0
+expand_margin_right = 15.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_renkj"]
+bg_color = Color(0.424673, 0.464074, 0.53919, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 15.0
+expand_margin_right = 15.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o857u"]
+
+[node name="FailScreen" type="Node2D"]
+script = ExtResource("1_o857u")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Node" type="Node" parent="."]
+
+[node name="bg" type="Sprite2D" parent="Node"]
+z_index = -5
+position = Vector2(3.8147e-05, -1.90735e-05)
+scale = Vector2(38.5, 21.5)
+texture = ExtResource("2_renkj")
+
+[node name="Label" type="Label" parent="Node"]
+offset_left = -512.0
+offset_top = -200.0
+offset_right = 517.0
+offset_bottom = -29.0
+theme_override_colors/font_color = Color(0.945098, 0.254902, 0.254902, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = ExtResource("3_5ew4a")
+theme_override_font_sizes/font_size = 66
+text = "You failed to get
+the target's information."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Node"]
+offset_left = -503.0
+offset_top = -40.0
+offset_right = 501.0
+offset_bottom = 117.0
+theme_override_fonts/font = ExtResource("3_5ew4a")
+theme_override_font_sizes/font_size = 33
+text = "BE CAREFUL: too many unsuccessful attempts will cause your operation to be shut down."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.8
+
+[node name="NextContact" type="Button" parent="."]
+offset_left = 269.0
+offset_top = 168.0
+offset_right = 474.0
+offset_bottom = 256.0
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5ew4a")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_o857u")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_renkj")
+theme_override_styles/normal = SubResource("StyleBoxFlat_renkj")
+text = "Next
+Contact"
+alignment = 0
+
+[node name=">" type="Label" parent="NextContact"]
+layout_mode = 0
+offset_left = 130.0
+offset_top = -16.0
+offset_right = 233.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5ew4a")
+theme_override_font_sizes/font_size = 66
+text = ">"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-360, 256)
+scale = Vector2(10.7314, 11.2355)
+sprite_frames = SubResource("SpriteFrames_o857u")
+frame_progress = 0.481476
+
+[connection signal="pressed" from="NextContact" to="." method="_on_next_contact_pressed"]

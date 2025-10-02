@@ -1,0 +1,301 @@
+[gd_scene load_steps=9 format=3 uid="uid://h1lpf3qr8s5h"]
+
+[ext_resource type="Script" uid="uid://d1g7mijtbh88i" path="res://scripts/apps/contacts.gd" id="1_7yxw5"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="2_7yxw5"]
+[ext_resource type="Texture2D" uid="uid://cocykbfdlpjtb" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_InputField01a.png" id="2_38avt"]
+[ext_resource type="Script" uid="uid://cb60ga4hvh6cr" path="res://scripts/apps/contacts_people.gd" id="4_38avt"]
+[ext_resource type="Texture2D" uid="uid://bncgq2d37gop3" path="res://assets/edited_characters.png" id="4_etq1e"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_etq1e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_etq1e"]
+size = Vector2(648, 44)
+
+[sub_resource type="Theme" id="Theme_7yxw5"]
+default_font = ExtResource("2_7yxw5")
+default_font_size = 22
+Label/colors/font_color = Color(0, 0, 0, 1)
+
+[node name="Contacts" type="Node2D"]
+position = Vector2(-104, -152)
+script = ExtResource("1_7yxw5")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -38.0
+offset_top = -78.0
+offset_right = 223.0
+offset_bottom = 136.02
+mouse_filter = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -10.0
+offset_top = -26.0
+offset_right = 678.0
+offset_bottom = 510.0
+mouse_filter = 2
+texture = ExtResource("2_38avt")
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.0383142
+anchor_top = -0.0841043
+anchor_right = 2.5977
+anchor_bottom = 0.102794
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Exit" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 630.0
+offset_top = -18.0
+offset_right = 670.0
+offset_bottom = 22.0
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.984314, 0.262745, 0.262745, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.941176, 0.25098, 0.25098, 1)
+theme_override_fonts/font = ExtResource("2_7yxw5")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_etq1e")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_etq1e")
+text = "X"
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-40, -88)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(316, 6)
+shape = SubResource("RectangleShape2D_etq1e")
+
+[node name="People" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+script = ExtResource("4_38avt")
+
+[node name="MargaretCollins" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Margaret Collins
+AGE: 67
+JOB: Retired librarian
+PHONE: 201-708-9097
+
+FAMILY: Widowed; has two adult children who live in different states
+
+HOBBIES: Gardening, forwarding chain emails, playing Facebook games, volunteering at the local church thrift shop
+"
+autowrap_mode = 2
+
+[node name="MargaretCollinsSprite" type="Sprite2D" parent="People/MargaretCollins"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(95, 2, 28, 29)
+
+[node name="CarlJenkins" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 391.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Carl Jenkins
+AGE: 71
+JOB: Retired Accountant
+EMAIL: cjenkins54@yahoo.com
+
+FAMILY: Divorced; one adult 
+daughter he talks to weekly
+HOBBIES:  Checking emails daily, tracking stocks, playing Sudoku online, reading newsletters from banks and financial services
+TECH SAVVINESS: Low
+
+"
+autowrap_mode = 2
+
+[node name="CarlJenkinsSprite" type="Sprite2D" parent="People/CarlJenkins"]
+position = Vector2(512, 76)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(94.965, 95.0346, 28.2061, 28.8744)
+
+[node name="BrianJensen" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Brian Jensen
+AGE: 43
+JOB: Public school
+science teacher
+PHONE: 506-441-0212
+
+FAMILY: Married, two kids in middle school
+HOBBIES: Online shopping, watching DIY tech videos, managing his fantasy football league
+
+TECH SAVVINESS: Moderate — knows some red flags, but is not vigilant when distracted or rushed"
+autowrap_mode = 2
+
+[node name="BrianJensenSprite" type="Sprite2D" parent="People/BrianJensen"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(64, 2, 28, 29)
+
+[node name="DanaMorales" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Dana Morales
+AGE: 34
+JOB: Freelance graphic 
+designer
+PHONE: 602-442-2388
+
+FAMILY: Lives with her partner; no kids
+HOBBIES: Reading privacy blogs, designing digital zines, going to art fairs
+TECH SAVVINESS: Above average — recognizes some phishing signs. However, is overly trusting of brand recognition and polished tone. "
+autowrap_mode = 2
+
+[node name="DanaMoralesSprite" type="Sprite2D" parent="People/DanaMorales"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(2, 33, 28, 29)
+
+[node name="TashaReid" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Tasha Reid
+AGE: 35
+JOB: Freelance UX Designer
+EMAIL: reid.tasha.ux@gmail.com
+
+FAMILY: Single, lives with her sister
+HOBBIES: Digital illustration, reading tech blogs, managing personal finances with budgeting apps
+TECH SAVVINESS: Medium — uses two-factor authentication and a password manager, but is not deeply familiar with financial security regulations"
+autowrap_mode = 2
+
+[node name="TashaReidSprite" type="Sprite2D" parent="People/TashaReid"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(64.0512, 95.0248, 27.8909, 28.7558)
+
+[node name="PriyaNair" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Priya Nair
+AGE: 29
+JOB: Cybersecurity policy 
+analyst
+PHONE: 719-780-1244
+
+FAMILY: Lives alone; often travels for conferences
+HOBBIES: Attending infosec webinars, photography, writing science communication articles
+TECH SAVVINESS: High — 2FA on all accounts, strong passwords, reads software updates."
+autowrap_mode = 2
+
+[node name="PriyaNairSprite" type="Sprite2D" parent="People/PriyaNair"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(95, 33, 28, 29)
+
+[node name="MarcusAllen" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 353.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Marcus Allen
+AGE: 41
+JOB: Senior DevOps Engineer 
+at a tech firm
+EMAIL: m.k.allen@outlook.com
+
+FAMILY: Married, no children
+HOBBIES:  Pen testing tools, home automation, cybersecurity podcasts, reading RFCs
+TECH SAVVINESS: Very high — uses hardware tokens, monitors phishing reports, writes internal security protocols at his company"
+autowrap_mode = 2
+
+[node name="MarcusAllenSprite" type="Sprite2D" parent="People/MarcusAllen"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(64.0625, 63.8104, 28.0089, 29.2865)
+
+[node name="ElijahBrooks" type="Label" parent="People"]
+visible = false
+layout_mode = 0
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 616.0
+offset_bottom = 368.0
+theme = SubResource("Theme_7yxw5")
+text = "NAME: Elijah Brooks
+AGE: 38
+JOB: IT Systems Administrator 
+at a healthcare company
+PHONE: 472-216-6497
+
+FAMILY: Married, one child
+HOBBIES: Network security forums, baking, home server maintenance
+TECH SAVVINESS: Expert — trains others on security awareness, hardware 2FA, reviews headers in suspicious emails"
+autowrap_mode = 2
+
+[node name="ElijahBrooksSprite" type="Sprite2D" parent="People/ElijahBrooks"]
+position = Vector2(512, 72)
+scale = Vector2(5.25231, 5.25231)
+texture = ExtResource("4_etq1e")
+region_enabled = true
+region_rect = Rect2(33, 33, 28, 29)
+
+[connection signal="pressed" from="Control/Exit" to="." method="_on_exit_pressed"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

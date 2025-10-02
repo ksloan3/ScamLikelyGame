@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dqjaiabxtup8h"
+path="res://.godot/imported/end_fail_cutscene.dialogue-5f0dadb54bc9f0fbe7beacc7090799b1.tres"
+
+[deps]
+
+source_file="res://dialogue/end_fail_cutscene.dialogue"
+dest_files=["res://.godot/imported/end_fail_cutscene.dialogue-5f0dadb54bc9f0fbe7beacc7090799b1.tres"]
+
+[params]
+
+defaults=true

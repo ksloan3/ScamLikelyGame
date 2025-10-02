@@ -1,0 +1,93 @@
+[gd_scene load_steps=7 format=3 uid="uid://cfbk0k2ktgfue"]
+
+[ext_resource type="Script" uid="uid://bmpt225jxpaxn" path="res://scripts/screens/goal_screen.gd" id="1_bb7my"]
+[ext_resource type="Texture2D" uid="uid://b3xvh582476k4" path="res://assets/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar07a.png" id="1_i0mhg"]
+[ext_resource type="FontFile" uid="uid://cl28rr12a0216" path="res://assets/fonts/Retro Gaming.ttf" id="2_bb7my"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bb7my"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_js7jm"]
+bg_color = Color(0.105882, 0.290196, 0.72549, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 15.0
+expand_margin_right = 15.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ibsqr"]
+bg_color = Color(0.309804, 0.721569, 1, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 15.0
+expand_margin_right = 15.0
+
+[node name="GoalScreen" type="Node2D"]
+script = ExtResource("1_bb7my")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Node" type="Node" parent="."]
+
+[node name="bg" type="Sprite2D" parent="Node"]
+z_index = -5
+position = Vector2(-1.33514e-05, -2.49996)
+scale = Vector2(38.5, 65.5833)
+texture = ExtResource("1_i0mhg")
+
+[node name="Label" type="Label" parent="Node"]
+offset_left = -416.0
+offset_top = -167.0
+offset_right = 421.0
+offset_bottom = 178.0
+pivot_offset = Vector2(1088, -448)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = ExtResource("2_bb7my")
+theme_override_font_sizes/font_size = 66
+text = "Goal: Meet your quota by the end of the 8th day.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node"]
+scale = Vector2(31.8069, 20.8769)
+sprite_frames = SubResource("SpriteFrames_bb7my")
+frame_progress = 0.528424
+
+[node name="GotIt" type="Button" parent="."]
+offset_left = -99.0
+offset_top = 137.0
+offset_right = 106.0
+offset_bottom = 225.0
+theme_override_colors/font_disabled_color = Color(0.14902, 0.478431, 0.913725, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.14902, 0.478431, 0.913725, 1)
+theme_override_colors/font_hover_color = Color(0.14902, 0.478431, 0.913725, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bb7my")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_js7jm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_js7jm")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_js7jm")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_js7jm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_js7jm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ibsqr")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_ibsqr")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ibsqr")
+text = "Got it."
+
+[connection signal="pressed" from="GotIt" to="." method="_on_got_it_pressed"]

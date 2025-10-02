@@ -1,0 +1,74 @@
+~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- "Hi, I’m from Google or whatever. You gotta confirm stuff soon or your account might get deleted — we’re doing a reset thing."
+	set GameManager.bad_response += 1
+	Dana: "What? That sounds weird — I use my account every day. Who did you say you were with?"
+
+# good
+- "Good morning, Ms. Morales. This is Jordan from Google Workspace Support. We’re following up on a flag tied to recent account inactivity."
+	Dana: "Hmm, I wasn’t aware of any changes... but okay. What kind of flag did you see?"
+
+# bad
+- "Hi Dana, I’m calling about your Gmail — it’s about to be suspended for inactivity unless you fix it with me now."
+	set GameManager.bad_response += 1
+	Dana: "What? That sounds weird — I use my account every day. Who did you say you were with?"
+
+
+~ layer_2
+# good
+- "I understand your hesitation. I can explain what we’re seeing before asking anything — this is a standard compliance check by Google."
+	Dana: "Okay. If you can explain what you’re seeing, I’ll hear you out."
+		
+# bad
+- "We just need to do this fast. You use the account, so let’s not waste time before it gets suspended or deleted today."
+	set GameManager.bad_response += 1
+	Dana: "This really doesn’t sound right. You’re being very vague."
+
+# bad
+- "Let’s skip the tech talk. This happens all the time — just share the info and I’ll take care of it quickly for you."
+	set GameManager.bad_response += 1
+	Dana: "This really doesn’t sound right. You’re being very vague."
+
+
+~ layer_3
+# good
+- "That’s fair. This call is recorded, and I’ll only ask what you linked during setup — no passwords or sensitive changes, I promise."
+	Dana: "Okay, I appreciate that. What do you need from me?"
+# bad
+- "You’re overthinking this. It’s a routine check — just give me what I need and I’ll finalize your reactivation and clear the flag."
+	set GameManager.bad_response += 1
+	Dana: "No, this is way too sketchy. I’m not giving you anything."
+
+# bad
+- "There’s no need to explain. It’s backend stuff anyway. I just need your answers so we can keep the account active and move on."
+	set GameManager.bad_response += 1
+	Dana: "No, this is way too sketchy. I’m not giving you anything."
+
+
+~ layer_4
+# bad
+- "Alright, just tell me your full name, email, and the phone number you used when you signed up. That should be enough to reset this."
+	set GameManager.bad_response += 1
+# bad
+- "I just need your backup number and email to clear the flag. Give me both and we’ll make sure this doesn’t disrupt your services."
+	set GameManager.bad_response += 1
+	
+# good
+- "To finalize reactivation, I need your name, email address on file, and the recovery number you linked in case of future access issues."
+
+# win
+if GameManager.bad_response < 2:
+	Dana: "Sure — it’s Dana Lynn Morales, my email is dana.morales.design@gmail.com, and the backup number is 555-302-4419. I appreciate you walking me through this."
+	do GameManager.success()
+
+# fail
+else:
+	Dana: "Nope. You almost had me, but something feels off. I’m reporting this and contacting Google support myself. Bye."
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END

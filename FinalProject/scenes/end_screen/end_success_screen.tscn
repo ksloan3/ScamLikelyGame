@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://2k6h48w16vhv"]
+
+[ext_resource type="Texture2D" uid="uid://hvrtu7x41sjp" path="res://assets/EndFailImage1.png" id="1_0ek8g"]
+[ext_resource type="Script" uid="uid://c3nikiyujsviv" path="res://scripts/screens/end_success_screen.gd" id="1_usww3"]
+[ext_resource type="Texture2D" uid="uid://drmph7q7asyi1" path="res://assets/EndFailImage2.png" id="2_ktcfl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ks7dh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0ek8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ktcfl")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="end_success_screen" type="Node2D"]
+script = ExtResource("1_usww3")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(14.3979, 14.3979)
+sprite_frames = SubResource("SpriteFrames_ks7dh")
+autoplay = "default"
+frame_progress = 0.59137

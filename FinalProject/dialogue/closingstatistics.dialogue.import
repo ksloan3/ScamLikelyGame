@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bpc4t8k2grv87"
+path="res://.godot/imported/closingstatistics.dialogue-9964b3e08f191e6c4933d2c0c014f6c8.tres"
+
+[deps]
+
+source_file="res://dialogue/closingstatistics.dialogue"
+dest_files=["res://.godot/imported/closingstatistics.dialogue-9964b3e08f191e6c4933d2c0c014f6c8.tres"]
+
+[params]
+
+defaults=true

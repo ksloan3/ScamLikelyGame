@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dserbb4smrqkk"
+path="res://.godot/imported/dana_morales.dialogue-04508f467c27d98ae01b7ec4f1ff66fa.tres"
+
+[deps]
+
+source_file="res://dialogue/dana_morales.dialogue"
+dest_files=["res://.godot/imported/dana_morales.dialogue-04508f467c27d98ae01b7ec4f1ff66fa.tres"]
+
+[params]
+
+defaults=true

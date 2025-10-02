@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://sqn53m1pgaoy"
+path="res://.godot/imported/priya_nair.dialogue-01b509a473c4eee5ef0e6ba275e40740.tres"
+
+[deps]
+
+source_file="res://dialogue/priya_nair.dialogue"
+dest_files=["res://.godot/imported/priya_nair.dialogue-01b509a473c4eee5ef0e6ba275e40740.tres"]
+
+[params]
+
+defaults=true

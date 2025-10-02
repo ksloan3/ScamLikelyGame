@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dag6uhuh6g8u4"
+path="res://.godot/imported/elijah_brooks.dialogue-07c51c421dbae1039c9b1877caf05fbd.tres"
+
+[deps]
+
+source_file="res://dialogue/elijah_brooks.dialogue"
+dest_files=["res://.godot/imported/elijah_brooks.dialogue-07c51c421dbae1039c9b1877caf05fbd.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,74 @@
+~ layer_1
+...[next=auto]
+Someone picked up.
+
+# good
+- "Good afternoon, Mr. Jensen. This is David from Billing Support at your provider. I’m calling about a recent payment failure we’d like to help resolve."
+	Brian: "Oh, I didn’t see anything about that in my inbox... But okay, what do I need to do?"
+
+# bad
+- "Hello Brian, this is Mike calling from the billing team. There’s a small issue with your payment info we need to fix before anything happens."
+	set GameManager.bad_response += 1
+	Brian: "Wait, who are you again? This doesn’t sound very official."
+
+# bad
+- "Hi Brian, this is Kevin from Billing Services. We had a payment issue on your account and need to get that sorted right away."
+	set GameManager.bad_response += 1
+	Brian: "Wait, who are you again? This doesn’t sound very official."
+
+~ layer_2
+
+# bad
+- "Let’s just fix this quickly — your payment failed and your account may be downgraded unless we act right now."
+	set GameManager.bad_response += 1
+	Brian: "This feels a little off… I’m not sure I should be doing this right now."
+# bad
+- "This happens sometimes, no big deal. If you just confirm some info, I’ll clear it and your account stays active and won't be taken out."
+	set GameManager.bad_response += 1
+	Brian: "This feels a little off… I’m not sure I should be doing this right now."
+
+# good
+- I understand the concern — we always notify users before any changes. I can verify a few things so you’re confident moving forward."
+	Brian: "Alright, I appreciate that. Go ahead with the verification steps."
+
+~ layer_3
+# bad
+- "Look, I’ve already got your contact info — so clearly this is legit. Let’s not drag this out longer than needed."
+	set GameManager.bad_response += 1
+	Brian: "Hmm… this is still sounding strange. I’m not sure I should be giving anything out."
+
+# bad
+- "Brian, this is normal — we just need to verify your identity and we can wrap this up without delay."
+	set GameManager.bad_response += 1
+	Brian: "Hmm… this is still sounding strange. I’m not sure I should be giving anything out."
+
+# good
+- "Of course — your caution makes sense. This call is logged, and I’ll only ask for info already tied to your account."
+	Brian: "Alright, I guess that makes sense. What do you need from me?"
+
+~ layer_4
+# bad
+- "I must get your email address and last four card digits to verify you’re the correct account holder here. It is critical you give me the right information."
+	set GameManager.bad_response += 1
+	
+# good
+- "I just need to confirm your name, email, and the last four digits of the card linked to your billing account."
+
+# bad
+- "Can you give me your full name, email, and the credit card details for this account?"
+	set GameManager.bad_response += 1
+
+
+# win
+if GameManager.bad_response < 2:
+	Brian: "Sure — my name’s Brian Charles Jensen, email is brian.jensen72@gmail.com, and the card ends in 6144. Let me know if you need anything else to fix this."
+	do GameManager.success()
+
+# fail
+else:
+	Brian: "No, sorry. This just doesn’t feel right anymore. I’m calling customer service myself to double-check. Goodbye."
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END

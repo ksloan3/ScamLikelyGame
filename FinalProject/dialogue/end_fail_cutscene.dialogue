@@ -1,0 +1,9 @@
+~ start
+Boss: “So… you didn’t make it. Not only that, your failures have alerted the police to our operation. Seriously?”
+You: ...
+Well, looks like it's time to get a new job. Maybe a crypto venture or MLM. Or both, at the same time.
+There will always be someone who falls for it.
+
+do GameManager.end_cutscene_end()
+
+=> END

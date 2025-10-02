@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://nmqgujm4rhj"
+path="res://.godot/imported/margaret_collins.dialogue-dd10b722ded6500374a28c38ae3caf0e.tres"
+
+[deps]
+
+source_file="res://dialogue/margaret_collins.dialogue"
+dest_files=["res://.godot/imported/margaret_collins.dialogue-dd10b722ded6500374a28c38ae3caf0e.tres"]
+
+[params]
+
+defaults=true

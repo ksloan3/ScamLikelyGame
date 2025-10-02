@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3 uid="uid://clb8l8dwg6ygx"]
+
+[ext_resource type="Script" uid="uid://tt5it2u4bsku" path="res://Emailthings/scripts/email_dialogue_screen.gd" id="1_k25e8"]
+[ext_resource type="Theme" uid="uid://dfadl2n5r583s" path="res://Emailthings/new_theme.tres" id="1_pigfk"]
+
+[node name="email_dialogue_screen" type="Node2D"]
+script = ExtResource("1_k25e8")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_top = -27.0
+offset_right = 1160.0
+offset_bottom = 773.0
+theme = ExtResource("1_pigfk")
+color = Color(0.954795, 0.958629, 0.961754, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="goodChoice" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.130172
+anchor_top = -0.00125
+anchor_right = 0.130172
+anchor_bottom = -0.00125
+offset_left = 35.0
+offset_top = 47.0
+offset_right = 935.0
+offset_bottom = 142.0
+scale = Vector2(0.8, 0.8)
+text = "Good Choice
+
+"
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="badChoice1" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.137129
+anchor_top = 0.11475
+anchor_right = 0.137129
+anchor_bottom = 0.11475
+offset_left = 27.0
+offset_top = 174.0
+offset_right = 927.0
+offset_bottom = 269.0
+scale = Vector2(0.8, 0.8)
+text = "Bad Choice 1
+
+"
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="badChoice2" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.146552
+anchor_top = 0.2275
+anchor_right = 0.146552
+anchor_bottom = 0.2275
+offset_left = 25.0
+offset_top = 286.0
+offset_right = 925.0
+offset_bottom = 381.0
+scale = Vector2(0.8, 0.8)
+text = "Bad Choice 2
+
+"
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 323)
+scale = Vector2(0.8, 0.8)
+
+[connection signal="pressed" from="ColorRect/goodChoice" to="." method="_on_good_choice_pressed"]
+[connection signal="pressed" from="ColorRect/badChoice1" to="." method="_on_bad_choice_1_pressed"]
+[connection signal="pressed" from="ColorRect/badChoice2" to="." method="_on_bad_choice_2_pressed"]

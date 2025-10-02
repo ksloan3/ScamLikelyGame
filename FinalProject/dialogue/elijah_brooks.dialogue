@@ -1,0 +1,73 @@
+~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- "Hey, I’m from Microsoft. We saw something weird on your login history and need to check your identity before we shut down access now."
+	set GameManager.bad_response += 1
+	Elijah: "What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?"
+
+# good
+- "Good afternoon, Mr. Brooks. This is Adrian from Azure Identity Services. We noticed a sign-in attempt from a deprecated device and need to confirm access metadata."
+	Elijah:  "That’s odd. I don’t recall deactivating any device — which one did the login attempt come from?"
+
+# bad
+- "Hi Elijah, we’re from Azure support. One of your devices tried to log in, and it didn’t match up. We need to verify your stuff quickly."
+	set GameManager.bad_response += 1
+	Elijah: "What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?"
+
+~ layer_2
+# bad
+- "This isn’t something we can send formally — just need to confirm your login setup fast so we can clear it and move on quickly."
+	set GameManager.bad_response += 1
+	Elijah: "That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further."
+
+# bad
+- "We saw an unrecognized login, and this is how we clear those out. If you don’t want issues later, we should handle this now today."
+	set GameManager.bad_response += 1
+	Elijah: "That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further."
+
+# good
+- "I understand your concern. We’re just verifying that the sign-in metadata matches what’s linked to your developer key. I’ll walk you through what was flagged."
+	Elijah: "Okay, show me what metadata you flagged. I want to make sure nothing was spoofed."
+
+
+~ layer_3
+# bad
+- "We don’t need to get into logs — just confirm the email and which device you last used. Then we’re done here and it’s handled."
+	set GameManager.bad_response += 1
+	Elijah:  "Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure."
+	
+# good
+- "This call is recorded. We only need metadata you already submitted, like device name and email — never credentials. The case is visible in your admin dashboard."
+	Elijah:  "Alright. That’s consistent with what I’d expect — go ahead with the confirmation then."
+	
+# bad
+- "I’ve been doing these all day, and it’s always fine. It’s a simple formality and you can verify later if needed. Just confirm now"
+	set GameManager.bad_response += 1
+	Elijah:  "Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure."
+
+~ layer_4
+# bad
+- "Let’s wrap up. Just give me your name, email, and device name so I can log it and unflag the account from the backend now."
+	set GameManager.bad_response += 1
+# bad
+- "I just need your full name, work email, and the device you used most recently. That clears the identity step today, thanks."
+	set GameManager.bad_response += 1
+
+# good
+- "To match the flagged session, I need your name, Microsoft-linked email, and device name from last Azure use — no login credentials are required ever."
+
+# win
+if GameManager.bad_response < 2:
+	Elijah: "Sure. Full name is Elijah Brooks, work email is e.brooks@medinetworks.org, and I used my Surface Pro 9 for the last Azure login. Let me know if anything else looks off."
+	do GameManager.success()
+
+# fail
+else:
+	Elijah: "Yeah, this isn’t passing my internal checks. I’ll open a formal ticket through my admin panel and flag this number. Don’t call again."
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END
