@@ -1,0 +1,102 @@
+[gd_resource type="Resource" script_class="DialogueResource" load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_t53vm"]
+
+[resource]
+script = ExtResource("1_t53vm")
+using_states = PackedStringArray()
+titles = {
+"start": "1"
+}
+character_names = PackedStringArray()
+first_title = "0"
+lines = {
+"0": {
+&"id": "0",
+&"next_id": "1",
+&"type": "title"
+},
+"1": {
+&"id": "1",
+&"next_id": "2",
+&"text": "You’ve seen how easily it can happen. A fake email. A convincing voice. A split-second decision.",
+&"type": "dialogue"
+},
+"2": {
+&"id": "2",
+&"next_id": "3",
+&"text": "But this isn't just a game.",
+&"type": "dialogue"
+},
+"3": {
+&"id": "3",
+&"next_id": "4",
+&"text": "Last year alone, nearly 1 million people in the United States alone fell victim to online scams according to the FBI’s Internet Crime Complaint Center.",
+&"type": "dialogue"
+},
+"4": {
+&"id": "4",
+&"next_id": "5",
+&"text": "Stay sharp. Question what feels off. And help others do the same.",
+&"type": "dialogue"
+},
+"5": {
+&"id": "5",
+&"next_id": "7",
+&"text": "Thanks for playing Scam Likely. Stay safe out there.",
+&"type": "dialogue"
+},
+"6": {
+&"id": "6",
+&"next_id": "7",
+&"type": ""
+},
+"7": {
+&"id": "7",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"function": "final_quit",
+&"i": 15,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 26,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "8",
+&"type": "mutation"
+},
+"8": {
+&"id": "8",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"9": {
+&"id": "9",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+}
+}
+raw_text = "~ start
+You’ve seen how easily it can happen. A fake email. A convincing voice. A split-second decision.
+But this isn't just a game.
+Last year alone, nearly 1 million people in the United States alone fell victim to online scams according to the FBI’s Internet Crime Complaint Center.
+Stay sharp. Question what feels off. And help others do the same.
+Thanks for playing Scam Likely. Stay safe out there.
+
+do GameManager.final_quit()
+=> END"
+metadata/dialogue_manager_version = "3.6.3"

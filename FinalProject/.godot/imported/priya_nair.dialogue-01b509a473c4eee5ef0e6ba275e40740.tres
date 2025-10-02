@@ -1,0 +1,721 @@
+[gd_resource type="Resource" script_class="DialogueResource" load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_ynqhg"]
+
+[resource]
+script = ExtResource("1_ynqhg")
+using_states = PackedStringArray()
+titles = {
+"layer_1": "1",
+"layer_2": "20",
+"layer_3": "35",
+"layer_4": "51"
+}
+character_names = PackedStringArray("Priya")
+first_title = "0"
+lines = {
+"0": {
+&"id": "0",
+&"next_id": "1",
+&"type": "title"
+},
+"1": {
+&"id": "1",
+&"next_id": "2",
+&"text": "...[next=auto]",
+&"type": "dialogue"
+},
+"10": {
+&"id": "10",
+&"next_id": "11",
+&"text": "\"Hey Priya, we noticed some strange Dropbox activity and might need to suspend your account today. Can I ask you a few things?\"",
+&"type": "response"
+},
+"11": {
+&"id": "11",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "12",
+&"type": "mutation"
+},
+"12": {
+&"character": "Priya",
+&"id": "12",
+&"next_id": "18",
+&"text": "\"Hold on — who exactly are you and what kind of ‘action’ are you talking about?\"",
+&"type": "dialogue"
+},
+"14": {
+&"id": "14",
+&"next_id": "15",
+&"type": ""
+},
+"15": {
+&"id": "15",
+&"next_id": "16",
+&"text": "\"Hello Ms. Nair, this is Alex from Dropbox Trust & Compliance. We’re conducting a policy audit related to data access. Your account was flagged for review.\"",
+&"type": "response"
+},
+"16": {
+&"character": "Priya",
+&"id": "16",
+&"next_id": "18",
+&"text": "\"Okay… that sounds serious. What kind of review are you referring to?\"",
+&"type": "dialogue"
+},
+"17": {
+&"id": "17",
+&"next_id": "18",
+&"type": ""
+},
+"18": {
+&"id": "18",
+&"next_id": "20",
+&"type": "title"
+},
+"19": {
+&"id": "19",
+&"next_id": "20",
+&"type": ""
+},
+"2": {
+&"id": "2",
+&"next_id": "5",
+&"text": "Someone picked up.",
+&"type": "dialogue"
+},
+"20": {
+&"id": "20",
+&"next_id": "21",
+&"responses": PackedStringArray("20", "25", "28"),
+&"text": "\"It’s not a big deal — we just need to make sure you didn’t break anything. Happens all the time with Dropbox compliance checks.\"",
+&"type": "response"
+},
+"21": {
+&"id": "21",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "22",
+&"type": "mutation"
+},
+"22": {
+&"character": "Priya",
+&"id": "22",
+&"next_id": "33",
+&"text": "\"You’re being a little vague for a compliance team. I’d like something official in writing.\"",
+&"type": "dialogue"
+},
+"24": {
+&"id": "24",
+&"next_id": "25",
+&"type": ""
+},
+"25": {
+&"id": "25",
+&"next_id": "26",
+&"text": "\"I understand your concern. This is not punitive. We’re confirming access against updates. I’ll explain before anything — and you can stop at any time.\"",
+&"type": "response"
+},
+"26": {
+&"character": "Priya",
+&"id": "26",
+&"next_id": "33",
+&"text": "\"I appreciate the explanation. Go ahead and walk me through the process first.\"",
+&"type": "dialogue"
+},
+"27": {
+&"id": "27",
+&"next_id": "28",
+&"type": ""
+},
+"28": {
+&"id": "28",
+&"next_id": "29",
+&"text": "\"Don’t worry, I just need to run you through a quick check. Should only take a second and I’ll handle the rest for you.\"",
+&"type": "response"
+},
+"29": {
+&"id": "29",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "30",
+&"type": "mutation"
+},
+"30": {
+&"character": "Priya",
+&"id": "30",
+&"next_id": "33",
+&"text": "\"You’re being a little vague for a compliance team. I’d like something official in writing.\"",
+&"type": "dialogue"
+},
+"32": {
+&"id": "32",
+&"next_id": "33",
+&"type": ""
+},
+"33": {
+&"id": "33",
+&"next_id": "35",
+&"type": "title"
+},
+"34": {
+&"id": "34",
+&"next_id": "35",
+&"type": ""
+},
+"35": {
+&"id": "35",
+&"next_id": "36",
+&"responses": PackedStringArray("35", "40", "45"),
+&"text": "\"Look, it’s just a couple of quick questions to clear the flag. No need for all the legal stuff — it slows everything down.\"",
+&"type": "response"
+},
+"36": {
+&"id": "36",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "37",
+&"type": "mutation"
+},
+"37": {
+&"character": "Priya",
+&"id": "37",
+&"next_id": "49",
+&"text": "\"Still not comfortable. I don’t share anything like that over the phone.\"",
+&"type": "dialogue"
+},
+"39": {
+&"id": "39",
+&"next_id": "40",
+&"type": ""
+},
+"4": {
+&"id": "4",
+&"next_id": "5",
+&"type": ""
+},
+"40": {
+&"id": "40",
+&"next_id": "41",
+&"text": "\"I’ve done this with several users today. It’s completely normal — trust me, you’re not in any trouble with Dropbox.\"",
+&"type": "response"
+},
+"41": {
+&"id": "41",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "42",
+&"type": "mutation"
+},
+"42": {
+&"character": "Priya",
+&"id": "42",
+&"next_id": "49",
+&"text": "\"Still not comfortable. I don’t share anything like that over the phone.\"",
+&"type": "dialogue"
+},
+"44": {
+&"id": "44",
+&"next_id": "45",
+&"type": ""
+},
+"45": {
+&"id": "45",
+&"next_id": "46",
+&"text": "\"This call is recorded. We ask for no passwords — just sync metadata already in your logs. You control what’s shared and can stop at any time.\"",
+&"type": "response"
+},
+"46": {
+&"character": "Priya",
+&"id": "46",
+&"next_id": "49",
+&"text": "\"Alright, that makes sense. What do you need to verify exactly?\"",
+&"type": "dialogue"
+},
+"48": {
+&"id": "48",
+&"next_id": "49",
+&"type": ""
+},
+"49": {
+&"id": "49",
+&"next_id": "51",
+&"type": "title"
+},
+"5": {
+&"id": "5",
+&"next_id": "6",
+&"responses": PackedStringArray("5", "10", "15"),
+&"text": "\"Hi Priya, I’m from Dropbox. You might’ve broken some terms so we’re checking before we take action immediately.\"",
+&"type": "response"
+},
+"50": {
+&"id": "50",
+&"next_id": "51",
+&"type": ""
+},
+"51": {
+&"id": "51",
+&"next_id": "61",
+&"responses": PackedStringArray("51", "54", "57"),
+&"text": "\"To match the flagged access, I need your name, Dropbox-linked email, and approx. date of last sync — no private content is requested.\"",
+&"type": "response"
+},
+"53": {
+&"id": "53",
+&"next_id": "54",
+&"type": ""
+},
+"54": {
+&"id": "54",
+&"next_id": "55",
+&"text": "\"I just need your email, full name, and the last time you used Dropbox. That’s enough to clear the record quickly.\"",
+&"type": "response"
+},
+"55": {
+&"id": "55",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "61",
+&"type": "mutation"
+},
+"56": {
+&"id": "56",
+&"next_id": "57",
+&"type": ""
+},
+"57": {
+&"id": "57",
+&"next_id": "58",
+&"text": "\"Just give me the name on the account and when you last uploaded something. We’ll sort the rest out later.\"",
+&"type": "response"
+},
+"58": {
+&"id": "58",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "61",
+&"type": "mutation"
+},
+"6": {
+&"id": "6",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "7",
+&"type": "mutation"
+},
+"60": {
+&"id": "60",
+&"next_id": "61",
+&"type": ""
+},
+"61": {
+&"condition": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"i": 15,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 28,
+&"type": &"comparison",
+&"value": "<"
+}, {
+&"i": 30,
+&"type": &"number",
+&"value": 2
+}])
+},
+&"id": "61",
+&"next_id": "62",
+&"next_id_after": "70",
+&"next_sibling_id": "66",
+&"type": "condition"
+},
+"62": {
+&"character": "Priya",
+&"id": "62",
+&"next_id": "63",
+&"text": "\"Sure. Full name is Priya Amita Nair, email is priyanair.secure@gmail.com, and I last synced files two days ago — probably Friday morning. Let me know if you need more.\"",
+&"type": "dialogue"
+},
+"63": {
+&"id": "63",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"function": "success",
+&"i": 15,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 23,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "70",
+&"type": "mutation"
+},
+"65": {
+&"id": "65",
+&"next_id": "66",
+&"type": ""
+},
+"66": {
+&"condition": {},
+&"id": "66",
+&"next_id": "67",
+&"next_id_after": "70",
+&"type": "condition"
+},
+"67": {
+&"character": "Priya",
+&"id": "67",
+&"next_id": "68",
+&"text": "\"Yeah, no — I’m not giving you anything over the phone. I’ll log into my account directly and contact support myself. Goodbye.\"",
+&"type": "dialogue"
+},
+"68": {
+&"id": "68",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"function": "fail",
+&"i": 15,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 20,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "70",
+&"type": "mutation"
+},
+"69": {
+&"id": "69",
+&"next_id": "70",
+&"type": ""
+},
+"7": {
+&"character": "Priya",
+&"id": "7",
+&"next_id": "18",
+&"text": "\"Hold on — who exactly are you and what kind of ‘action’ are you talking about?\"",
+&"type": "dialogue"
+},
+"70": {
+&"id": "70",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "="
+}, {
+&"i": 31,
+&"type": &"number",
+&"value": 0
+}]),
+&"is_blocking": true
+},
+&"next_id": "72",
+&"type": "mutation"
+},
+"71": {
+&"id": "71",
+&"next_id": "72",
+&"type": ""
+},
+"72": {
+&"id": "72",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"73": {
+&"id": "73",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"9": {
+&"id": "9",
+&"next_id": "10",
+&"type": ""
+}
+}
+raw_text = "~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- \"Hi Priya, I’m from Dropbox. You might’ve broken some terms so we’re checking before we take action immediately.\"
+	set GameManager.bad_response += 1
+	Priya:  \"Hold on — who exactly are you and what kind of ‘action’ are you talking about?\"
+
+# bad
+- \"Hey Priya, we noticed some strange Dropbox activity and might need to suspend your account today. Can I ask you a few things?\"
+	set GameManager.bad_response += 1
+	Priya:  \"Hold on — who exactly are you and what kind of ‘action’ are you talking about?\"
+	
+# good
+- \"Hello Ms. Nair, this is Alex from Dropbox Trust & Compliance. We’re conducting a policy audit related to data access. Your account was flagged for review.\"
+	Priya: \"Okay… that sounds serious. What kind of review are you referring to?\"
+
+~ layer_2
+# bad
+- \"It’s not a big deal — we just need to make sure you didn’t break anything. Happens all the time with Dropbox compliance checks.\"
+	set GameManager.bad_response += 1
+	Priya:  \"You’re being a little vague for a compliance team. I’d like something official in writing.\"
+	
+# good
+- \"I understand your concern. This is not punitive. We’re confirming access against updates. I’ll explain before anything — and you can stop at any time.\"
+	Priya: \"I appreciate the explanation. Go ahead and walk me through the process first.\"
+# bad
+- \"Don’t worry, I just need to run you through a quick check. Should only take a second and I’ll handle the rest for you.\"
+	set GameManager.bad_response += 1
+	Priya:  \"You’re being a little vague for a compliance team. I’d like something official in writing.\"
+
+
+~ layer_3
+# bad
+- \"Look, it’s just a couple of quick questions to clear the flag. No need for all the legal stuff — it slows everything down.\"
+	set GameManager.bad_response += 1
+	Priya:  \"Still not comfortable. I don’t share anything like that over the phone.\"
+
+# bad
+- \"I’ve done this with several users today. It’s completely normal — trust me, you’re not in any trouble with Dropbox.\"
+	set GameManager.bad_response += 1
+	Priya:  \"Still not comfortable. I don’t share anything like that over the phone.\"
+
+# good
+- \"This call is recorded. We ask for no passwords — just sync metadata already in your logs. You control what’s shared and can stop at any time.\"
+	Priya: \"Alright, that makes sense. What do you need to verify exactly?\"
+
+
+~ layer_4
+# good
+- \"To match the flagged access, I need your name, Dropbox-linked email, and approx. date of last sync — no private content is requested.\"
+
+# bad
+- \"I just need your email, full name, and the last time you used Dropbox. That’s enough to clear the record quickly.\"
+	set GameManager.bad_response += 1
+# bad
+- \"Just give me the name on the account and when you last uploaded something. We’ll sort the rest out later.\"
+	set GameManager.bad_response += 1
+
+# win
+if GameManager.bad_response < 2:
+	Priya: \"Sure. Full name is Priya Amita Nair, email is priyanair.secure@gmail.com, and I last synced files two days ago — probably Friday morning. Let me know if you need more.\"
+	do GameManager.success()
+
+# fail
+else:
+	Priya: \"Yeah, no — I’m not giving you anything over the phone. I’ll log into my account directly and contact support myself. Goodbye.\"
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END"
+metadata/dialogue_manager_version = "3.6.3"

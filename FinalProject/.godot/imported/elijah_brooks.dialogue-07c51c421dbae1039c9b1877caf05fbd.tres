@@ -1,0 +1,721 @@
+[gd_resource type="Resource" script_class="DialogueResource" load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_a67l0"]
+
+[resource]
+script = ExtResource("1_a67l0")
+using_states = PackedStringArray()
+titles = {
+"layer_1": "1",
+"layer_2": "20",
+"layer_3": "36",
+"layer_4": "51"
+}
+character_names = PackedStringArray("Elijah")
+first_title = "0"
+lines = {
+"0": {
+&"id": "0",
+&"next_id": "1",
+&"type": "title"
+},
+"1": {
+&"id": "1",
+&"next_id": "2",
+&"text": "...[next=auto]",
+&"type": "dialogue"
+},
+"10": {
+&"id": "10",
+&"next_id": "11",
+&"text": "\"Good afternoon, Mr. Brooks. This is Adrian from Azure Identity Services. We noticed a sign-in attempt from a deprecated device and need to confirm access metadata.\"",
+&"type": "response"
+},
+"11": {
+&"character": "Elijah",
+&"id": "11",
+&"next_id": "18",
+&"text": "\"That’s odd. I don’t recall deactivating any device — which one did the login attempt come from?\"",
+&"type": "dialogue"
+},
+"13": {
+&"id": "13",
+&"next_id": "14",
+&"type": ""
+},
+"14": {
+&"id": "14",
+&"next_id": "15",
+&"text": "\"Hi Elijah, we’re from Azure support. One of your devices tried to log in, and it didn’t match up. We need to verify your stuff quickly.\"",
+&"type": "response"
+},
+"15": {
+&"id": "15",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "16",
+&"type": "mutation"
+},
+"16": {
+&"character": "Elijah",
+&"id": "16",
+&"next_id": "18",
+&"text": "\"What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?\"",
+&"type": "dialogue"
+},
+"17": {
+&"id": "17",
+&"next_id": "18",
+&"type": ""
+},
+"18": {
+&"id": "18",
+&"next_id": "20",
+&"type": "title"
+},
+"19": {
+&"id": "19",
+&"next_id": "20",
+&"type": ""
+},
+"2": {
+&"id": "2",
+&"next_id": "5",
+&"text": "Someone picked up.",
+&"type": "dialogue"
+},
+"20": {
+&"id": "20",
+&"next_id": "21",
+&"responses": PackedStringArray("20", "25", "30"),
+&"text": "\"This isn’t something we can send formally — just need to confirm your login setup fast so we can clear it and move on quickly.\"",
+&"type": "response"
+},
+"21": {
+&"id": "21",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "22",
+&"type": "mutation"
+},
+"22": {
+&"character": "Elijah",
+&"id": "22",
+&"next_id": "34",
+&"text": "\"That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further.\"",
+&"type": "dialogue"
+},
+"24": {
+&"id": "24",
+&"next_id": "25",
+&"type": ""
+},
+"25": {
+&"id": "25",
+&"next_id": "26",
+&"text": "\"We saw an unrecognized login, and this is how we clear those out. If you don’t want issues later, we should handle this now today.\"",
+&"type": "response"
+},
+"26": {
+&"id": "26",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "27",
+&"type": "mutation"
+},
+"27": {
+&"character": "Elijah",
+&"id": "27",
+&"next_id": "34",
+&"text": "\"That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further.\"",
+&"type": "dialogue"
+},
+"29": {
+&"id": "29",
+&"next_id": "30",
+&"type": ""
+},
+"30": {
+&"id": "30",
+&"next_id": "31",
+&"text": "\"I understand your concern. We’re just verifying that the sign-in metadata matches what’s linked to your developer key. I’ll walk you through what was flagged.\"",
+&"type": "response"
+},
+"31": {
+&"character": "Elijah",
+&"id": "31",
+&"next_id": "34",
+&"text": "\"Okay, show me what metadata you flagged. I want to make sure nothing was spoofed.\"",
+&"type": "dialogue"
+},
+"33": {
+&"id": "33",
+&"next_id": "34",
+&"type": ""
+},
+"34": {
+&"id": "34",
+&"next_id": "36",
+&"type": "title"
+},
+"35": {
+&"id": "35",
+&"next_id": "36",
+&"type": ""
+},
+"36": {
+&"id": "36",
+&"next_id": "37",
+&"responses": PackedStringArray("36", "41", "45"),
+&"text": "\"We don’t need to get into logs — just confirm the email and which device you last used. Then we’re done here and it’s handled.\"",
+&"type": "response"
+},
+"37": {
+&"id": "37",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "38",
+&"type": "mutation"
+},
+"38": {
+&"character": "Elijah",
+&"id": "38",
+&"next_id": "49",
+&"text": "\"Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure.\"",
+&"type": "dialogue"
+},
+"4": {
+&"id": "4",
+&"next_id": "5",
+&"type": ""
+},
+"40": {
+&"id": "40",
+&"next_id": "41",
+&"type": ""
+},
+"41": {
+&"id": "41",
+&"next_id": "42",
+&"text": "\"This call is recorded. We only need metadata you already submitted, like device name and email — never credentials. The case is visible in your admin dashboard.\"",
+&"type": "response"
+},
+"42": {
+&"character": "Elijah",
+&"id": "42",
+&"next_id": "49",
+&"text": "\"Alright. That’s consistent with what I’d expect — go ahead with the confirmation then.\"",
+&"type": "dialogue"
+},
+"44": {
+&"id": "44",
+&"next_id": "45",
+&"type": ""
+},
+"45": {
+&"id": "45",
+&"next_id": "46",
+&"text": "\"I’ve been doing these all day, and it’s always fine. It’s a simple formality and you can verify later if needed. Just confirm now\"",
+&"type": "response"
+},
+"46": {
+&"id": "46",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "47",
+&"type": "mutation"
+},
+"47": {
+&"character": "Elijah",
+&"id": "47",
+&"next_id": "49",
+&"text": "\"Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure.\"",
+&"type": "dialogue"
+},
+"48": {
+&"id": "48",
+&"next_id": "49",
+&"type": ""
+},
+"49": {
+&"id": "49",
+&"next_id": "51",
+&"type": "title"
+},
+"5": {
+&"id": "5",
+&"next_id": "6",
+&"responses": PackedStringArray("5", "10", "14"),
+&"text": "\"Hey, I’m from Microsoft. We saw something weird on your login history and need to check your identity before we shut down access now.\"",
+&"type": "response"
+},
+"50": {
+&"id": "50",
+&"next_id": "51",
+&"type": ""
+},
+"51": {
+&"id": "51",
+&"next_id": "52",
+&"responses": PackedStringArray("51", "54", "58"),
+&"text": "\"Let’s wrap up. Just give me your name, email, and device name so I can log it and unflag the account from the backend now.\"",
+&"type": "response"
+},
+"52": {
+&"id": "52",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "61",
+&"type": "mutation"
+},
+"53": {
+&"id": "53",
+&"next_id": "54",
+&"type": ""
+},
+"54": {
+&"id": "54",
+&"next_id": "55",
+&"text": "\"I just need your full name, work email, and the device you used most recently. That clears the identity step today, thanks.\"",
+&"type": "response"
+},
+"55": {
+&"id": "55",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "61",
+&"type": "mutation"
+},
+"57": {
+&"id": "57",
+&"next_id": "58",
+&"type": ""
+},
+"58": {
+&"id": "58",
+&"next_id": "61",
+&"text": "\"To match the flagged session, I need your name, Microsoft-linked email, and device name from last Azure use — no login credentials are required ever.\"",
+&"type": "response"
+},
+"6": {
+&"id": "6",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "+="
+}, {
+&"i": 32,
+&"type": &"number",
+&"value": 1
+}]),
+&"is_blocking": true
+},
+&"next_id": "7",
+&"type": "mutation"
+},
+"60": {
+&"id": "60",
+&"next_id": "61",
+&"type": ""
+},
+"61": {
+&"condition": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"i": 15,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 28,
+&"type": &"comparison",
+&"value": "<"
+}, {
+&"i": 30,
+&"type": &"number",
+&"value": 2
+}])
+},
+&"id": "61",
+&"next_id": "62",
+&"next_id_after": "70",
+&"next_sibling_id": "66",
+&"type": "condition"
+},
+"62": {
+&"character": "Elijah",
+&"id": "62",
+&"next_id": "63",
+&"text": "\"Sure. Full name is Elijah Brooks, work email is e.brooks@medinetworks.org, and I used my Surface Pro 9 for the last Azure login. Let me know if anything else looks off.\"",
+&"type": "dialogue"
+},
+"63": {
+&"id": "63",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"function": "success",
+&"i": 15,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 23,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "70",
+&"type": "mutation"
+},
+"65": {
+&"id": "65",
+&"next_id": "66",
+&"type": ""
+},
+"66": {
+&"condition": {},
+&"id": "66",
+&"next_id": "67",
+&"next_id_after": "70",
+&"type": "condition"
+},
+"67": {
+&"character": "Elijah",
+&"id": "67",
+&"next_id": "68",
+&"text": "\"Yeah, this isn’t passing my internal checks. I’ll open a formal ticket through my admin panel and flag this number. Don’t call again.\"",
+&"type": "dialogue"
+},
+"68": {
+&"id": "68",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 3,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 14,
+&"type": &"dot"
+}, {
+&"function": "fail",
+&"i": 15,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 20,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "70",
+&"type": "mutation"
+},
+"69": {
+&"id": "69",
+&"next_id": "70",
+&"type": ""
+},
+"7": {
+&"character": "Elijah",
+&"id": "7",
+&"next_id": "18",
+&"text": "\"What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?\"",
+&"type": "dialogue"
+},
+"70": {
+&"id": "70",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"i": 4,
+&"type": &"variable",
+&"value": "GameManager"
+}, {
+&"i": 15,
+&"type": &"dot"
+}, {
+&"i": 16,
+&"type": &"variable",
+&"value": "bad_response"
+}, {
+&"i": 29,
+&"type": &"assignment",
+&"value": "="
+}, {
+&"i": 31,
+&"type": &"number",
+&"value": 0
+}]),
+&"is_blocking": true
+},
+&"next_id": "72",
+&"type": "mutation"
+},
+"71": {
+&"id": "71",
+&"next_id": "72",
+&"type": ""
+},
+"72": {
+&"id": "72",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"73": {
+&"id": "73",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"9": {
+&"id": "9",
+&"next_id": "10",
+&"type": ""
+}
+}
+raw_text = "~ layer_1
+...[next=auto]
+Someone picked up.
+
+# bad
+- \"Hey, I’m from Microsoft. We saw something weird on your login history and need to check your identity before we shut down access now.\"
+	set GameManager.bad_response += 1
+	Elijah: \"What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?\"
+
+# good
+- \"Good afternoon, Mr. Brooks. This is Adrian from Azure Identity Services. We noticed a sign-in attempt from a deprecated device and need to confirm access metadata.\"
+	Elijah:  \"That’s odd. I don’t recall deactivating any device — which one did the login attempt come from?\"
+
+# bad
+- \"Hi Elijah, we’re from Azure support. One of your devices tried to log in, and it didn’t match up. We need to verify your stuff quickly.\"
+	set GameManager.bad_response += 1
+	Elijah: \"What exactly are you referring to? I don’t recognize this process at all — can you send this request through my admin console instead?\"
+
+~ layer_2
+# bad
+- \"This isn’t something we can send formally — just need to confirm your login setup fast so we can clear it and move on quickly.\"
+	set GameManager.bad_response += 1
+	Elijah: \"That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further.\"
+
+# bad
+- \"We saw an unrecognized login, and this is how we clear those out. If you don’t want issues later, we should handle this now today.\"
+	set GameManager.bad_response += 1
+	Elijah: \"That doesn’t align with Microsoft’s protocol. I’m going to check this from my side before going further.\"
+
+# good
+- \"I understand your concern. We’re just verifying that the sign-in metadata matches what’s linked to your developer key. I’ll walk you through what was flagged.\"
+	Elijah: \"Okay, show me what metadata you flagged. I want to make sure nothing was spoofed.\"
+
+
+~ layer_3
+# bad
+- \"We don’t need to get into logs — just confirm the email and which device you last used. Then we’re done here and it’s handled.\"
+	set GameManager.bad_response += 1
+	Elijah:  \"Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure.\"
+	
+# good
+- \"This call is recorded. We only need metadata you already submitted, like device name and email — never credentials. The case is visible in your admin dashboard.\"
+	Elijah:  \"Alright. That’s consistent with what I’d expect — go ahead with the confirmation then.\"
+	
+# bad
+- \"I’ve been doing these all day, and it’s always fine. It’s a simple formality and you can verify later if needed. Just confirm now\"
+	set GameManager.bad_response += 1
+	Elijah:  \"Nope. If this were legitimate, I’d see it in my Azure dashboard. This doesn’t follow procedure.\"
+
+~ layer_4
+# bad
+- \"Let’s wrap up. Just give me your name, email, and device name so I can log it and unflag the account from the backend now.\"
+	set GameManager.bad_response += 1
+# bad
+- \"I just need your full name, work email, and the device you used most recently. That clears the identity step today, thanks.\"
+	set GameManager.bad_response += 1
+
+# good
+- \"To match the flagged session, I need your name, Microsoft-linked email, and device name from last Azure use — no login credentials are required ever.\"
+
+# win
+if GameManager.bad_response < 2:
+	Elijah: \"Sure. Full name is Elijah Brooks, work email is e.brooks@medinetworks.org, and I used my Surface Pro 9 for the last Azure login. Let me know if anything else looks off.\"
+	do GameManager.success()
+
+# fail
+else:
+	Elijah: \"Yeah, this isn’t passing my internal checks. I’ll open a formal ticket through my admin panel and flag this number. Don’t call again.\"
+	do GameManager.fail()
+
+set GameManager.bad_response = 0
+
+=> END"
+metadata/dialogue_manager_version = "3.6.3"
